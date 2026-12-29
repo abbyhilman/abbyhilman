@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Abby Hilman — Full-stack developer with a mobile background">
+  <defs>
+    <radialGradient id="indigoGlow" cx="88%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#161618" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="60%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="#161618" stroke="#2E2E36" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="298" rx="15.5" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="15.5" fill="url(#indigoGlow)"/>
+  <rect x="44" y="0.5" width="320" height="2" rx="1" fill="url(#accentBar)"/>
+
+  <!-- Eyebrow -->
+  <g transform="translate(56, 54)">
+    <circle cx="5" cy="-4" r="4" fill="#34D399"/>
+    <text x="18" y="0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="1.6" fill="#93939B">@ABBYHILMAN · JAKARTA, INDONESIA</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="56" y="122" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.6" fill="#F2F2F3">Abby Hilman</text>
+
+  <!-- Subtitle -->
+  <text x="56" y="160" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="500" letter-spacing="-0.3" fill="#B6B6BD">Full-stack developer with a <tspan fill="#A5B4FC">mobile background</tspan>.</text>
+
+  <!-- Descriptor -->
+  <text x="56" y="191" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#93939B">Android apps  ·  Web portals  ·  Backend services  ·  Internal AI tools</text>
+
+  <!-- Right-side Layered Architecture Emblem -->
+  <g transform="translate(812, 42)">
+    <rect x="0" y="0" width="332" height="172" rx="12" fill="#1C1C1F" stroke="#2E2E36" stroke-width="1"/>
+    <text x="20" y="26" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#93939B">SYSTEMS I SHIP</text>
+    <circle cx="308" cy="22" r="3" fill="#818CF8"/>
+
+    <!-- Layer rows -->
+    <g transform="translate(20, 42)">
+      <rect x="0" y="0" width="292" height="24" rx="6" fill="#242428" stroke="#36363F" stroke-width="1"/>
+      <rect x="6" y="6" width="4" height="12" rx="2" fill="#38BDF8"/>
+      <text x="18" y="16" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F2F2F3">MOBILE</text>
+      <text x="280" y="16" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#93939B">Kotlin · Flutter · RN</text>
+
+      <rect x="0" y="30" width="292" height="24" rx="6" fill="#242428" stroke="#36363F" stroke-width="1"/>
+      <rect x="6" y="36" width="4" height="12" rx="2" fill="#818CF8"/>
+      <text x="18" y="46" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F2F2F3">WEB PORTAL</text>
+      <text x="280" y="46" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#93939B">Next.js · React · TS</text>
+
+      <rect x="0" y="60" width="292" height="24" rx="6" fill="#242428" stroke="#36363F" stroke-width="1"/>
+      <rect x="6" y="66" width="4" height="12" rx="2" fill="#34D399"/>
+      <text x="18" y="76" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F2F2F3">BACKEND</text>
+      <text x="280" y="76" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#93939B">Spring · Go · Postgres</text>
+
+      <rect x="0" y="90" width="292" height="24" rx="6" fill="#1E1F38" stroke="#4F46E5" stroke-opacity="0.55" stroke-width="1"/>
+      <rect x="6" y="96" width="4" height="12" rx="2" fill="#FBBF24"/>
+      <text x="18" y="106" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F2F2F3">AI / RAG</text>
+      <text x="280" y="106" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#A5B4FC">LLM · pgvector · OCR</text>
+    </g>
+  </g>
+
+  <!-- Divider -->
+  <line x1="56" y1="234" x2="1144" y2="234" stroke="#2E2E36" stroke-width="1"/>
+
+  <!-- Bottom Verified Snapshot Strip -->
+  <g transform="translate(56, 266)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <text x="0" y="0" font-size="18" font-weight="700" fill="#F2F2F3">2018–2026</text>
+    <text x="114" y="-1" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#93939B">CAREER TIMELINE</text>
+
+    <line x1="264" y1="-14" x2="264" y2="4" stroke="#2E2E36" stroke-width="1"/>
+
+    <text x="290" y="0" font-size="18" font-weight="700" fill="#F2F2F3">11</text>
+    <text x="320" y="-1" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#93939B">SHIPPED PROJECTS &amp; CASE STUDIES</text>
+
+    <line x1="564" y1="-14" x2="564" y2="4" stroke="#2E2E36" stroke-width="1"/>
+
+    <text x="590" y="0" font-size="18" font-weight="700" fill="#818CF8">Bale Syariah</text>
+    <text x="714" y="-1" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#93939B">BANK SYARIAH NASIONAL</text>
+
+    <text x="1088" y="-1" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#B6B6BD">abby-hilman.netlify.app →</text>
+  </g>
+</svg>

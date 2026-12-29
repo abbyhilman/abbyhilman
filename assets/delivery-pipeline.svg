@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="End-to-End Delivery Pipeline: Client, Backend, AI/RAG, Ship and Observe">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#818CF8"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#52525B"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="263" rx="16" fill="#161618" stroke="#2E2E36" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="44" y="38" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="1.6" fill="#93939B">ENGINEERING PIPELINE · END-TO-END DELIVERY</text>
+  <text x="1156" y="38" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E6E78">DESIGN → BUILD → AI GROUNDING → OBSERVE</text>
+
+  <!-- Stage 01: Client -->
+  <g transform="translate(44, 64)">
+    <rect x="0" y="0" width="248" height="126" rx="12" fill="#1C1C1F" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="18" y="26" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#38BDF8">01 · CLIENT APPS</text>
+    <text x="18" y="48" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#F2F2F3">Mobile &amp; Web UI</text>
+    <text x="18" y="72" font-family="ui-monospace, monospace" font-size="11" fill="#B6B6BD">Kotlin · Flutter · React Native</text>
+    <text x="18" y="90" font-family="ui-monospace, monospace" font-size="11" fill="#B6B6BD">Next.js · React · Redux · TS</text>
+    <text x="18" y="109" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">Figma → reusable components</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="294" y1="127" x2="328" y2="127" stroke="#818CF8" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Stage 02: API & Core -->
+  <g transform="translate(332, 64)">
+    <rect x="0" y="0" width="248" height="126" rx="12" fill="#1C1C1F" stroke="#34D399" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="18" y="26" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#34D399">02 · API &amp; SERVICES</text>
+    <text x="18" y="48" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#F2F2F3">Backend &amp; Data</text>
+    <text x="18" y="72" font-family="ui-monospace, monospace" font-size="11" fill="#B6B6BD">Java Spring · Golang · REST</text>
+    <text x="18" y="90" font-family="ui-monospace, monospace" font-size="11" fill="#B6B6BD">PostgreSQL · DBeaver · Firebase</text>
+    <text x="18" y="109" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">Bruno &amp; Postman API testing</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="582" y1="127" x2="616" y2="127" stroke="#818CF8" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Stage 03: AI & RAG -->
+  <g transform="translate(620, 64)">
+    <rect x="0" y="0" width="248" height="126" rx="12" fill="#1E1F38" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="18" y="26" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#A5B4FC">03 · INTERNAL AI</text>
+    <text x="18" y="48" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#F2F2F3">GenAI &amp; RAG</text>
+    <text x="18" y="72" font-family="ui-monospace, monospace" font-size="11" fill="#C7D2FE">LLM · Prompt Engineering</text>
+    <text x="18" y="90" font-family="ui-monospace, monospace" font-size="11" fill="#C7D2FE">Supabase pgvector · OCR</text>
+    <text x="18" y="109" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Streamed answers &amp; citations</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="870" y1="127" x2="904" y2="127" stroke="#818CF8" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Stage 04: Ship & Observe -->
+  <g transform="translate(908, 64)">
+    <rect x="0" y="0" width="248" height="126" rx="12" fill="#1C1C1F" stroke="#FBBF24" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="18" y="26" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#FBBF24">04 · SHIP &amp; OBSERVE</text>
+    <text x="18" y="48" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#F2F2F3">CI/CD &amp; Telemetry</text>
+    <text x="18" y="72" font-family="ui-monospace, monospace" font-size="11" fill="#B6B6BD">Docker · Jenkins · Nexus · GCP</text>
+    <text x="18" y="90" font-family="ui-monospace, monospace" font-size="11" fill="#B6B6BD">CodeMagic · Fastlane · App Ctr</text>
+    <text x="18" y="109" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">Elastic · Dynatrace · Grafana</text>
+  </g>
+
+  <!-- Feedback Loop Path -->
+  <path d="M 1032 192 L 1032 222 Q 1032 228 1026 228 L 174 228 Q 168 228 168 222 L 168 196" fill="none" stroke="#3F3F48" stroke-width="1.3" stroke-dasharray="5 5" marker-end="url(#arrowMuted)"/>
+  <rect x="378" y="216" width="444" height="24" rx="12" fill="#161618" stroke="#2E2E36" stroke-width="1"/>
+  <text x="600" y="232" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#93939B">FEEDBACK LOOP · Crashlytics · Analytics · Jira → Discord Alerts</text>
+</svg>
