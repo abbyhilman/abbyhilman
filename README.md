@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://abby-hilman.netlify.app"><img src="./assets/hero-banner.svg" alt="Abby Hilman — Full-stack developer with a mobile background" width="100%" /></a>
+  <a href="https://abby-hilman.netlify.app"><img src="./assets/hero-banner.svg?v=3" alt="Abby Hilman — Full-stack developer with a mobile background" width="100%" /></a>
 </div>
 
 <div align="center">
