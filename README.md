@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://abby-hilman.netlify.app"><img src="./assets/hero-banner.svg?v=3" alt="Abby Hilman — Full-stack developer with a mobile background" width="100%" /></a>
+  <a href="https://abby-hilman.netlify.app"><img src="./assets/hero-banner.svg?v=4" alt="Abby Hilman — Full-stack developer with a mobile background" width="100%" /></a>
 </div>
 
 <div align="center">
@@ -17,7 +17,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://abby-hilman.netlify.app"><img src="./assets/career-timeline.svg?v=2" alt="Career Chronicle 2018–2026" width="100%" /></a>
+  <a href="https://abby-hilman.netlify.app"><img src="./assets/career-timeline.svg?v=3" alt="Career Chronicle 2018–2026" width="100%" /></a>
 </div>
 
 <div align="center">
@@ -37,7 +37,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://abby-hilman.netlify.app"><img src="./assets/project-map.svg?v=2" alt="Project Matrix — 11 Shipped Works" width="100%" /></a>
+  <a href="https://abby-hilman.netlify.app"><img src="./assets/project-map.svg?v=3" alt="Project Matrix — 11 Shipped Works" width="100%" /></a>
 </div>
 
 <br/>
@@ -89,7 +89,7 @@
 </details>
 
 <details>
-<summary><strong>Selected Projects</strong> (11 shipped works)</summary>
+<summary><strong>Selected Projects</strong> (11 shipped works · 9 entries)</summary>
 
 | Project | Focus | Stack | Link |
 | :-- | :-- | :-- | :-- |
@@ -110,10 +110,11 @@
 
 | # | Service | Scope |
 | :-- | :-- | :-- |
-| `01` | **React Native Dev** | Cross-platform iOS &amp; Android apps from a shared codebase |
-| `02` | **Flutter Development** | Natively compiled mobile experiences with CI/CD store delivery |
-| `03` | **Mobile UI/UX** | Figma-to-code interfaces built with reusable component systems |
-| `04` | **API Integration** | Reliable integration with enterprise Java Spring, Go &amp; REST backends |
-| `05` | **Performance Optimization** | Faster load times, lower crash rates &amp; smooth UI interactions |
+| `01` | **Mobile Engineering** | Kotlin, Flutter &amp; React Native apps with CI/CD store delivery |
+| `02` | **Full-Stack Web &amp; CMS** | Next.js, React &amp; TypeScript portals, dashboards &amp; custom CMS |
+| `03` | **Backend &amp; API Services** | Java Spring, Go &amp; PostgreSQL REST APIs with automated testing |
+| `04` | **GenAI, RAG &amp; OCR** | Grounded knowledge assistants, pgvector retrieval &amp; OCR pipelines |
+| `05` | **UI/UX &amp; Performance** | Figma-to-code component systems, faster loads &amp; lower crash rates |
+| `06` | **CI/CD &amp; Observability** | Docker, Jenkins, Fastlane, CodeMagic, Elastic, Dynatrace &amp; Grafana |
 
 </details>

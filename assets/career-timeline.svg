@@ -118,5 +118,5 @@
   <!-- Footer -->
   <line x1="44" y1="284" x2="1156" y2="284" stroke="#24242A" stroke-width="1"/>
   <text x="44" y="303" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E6E78">EDUCATION · Universitas Trisakti — S1 Teknik Informatika (2015–2019)</text>
-  <text x="1156" y="303" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E6E78">● Active Role   ● Senior Mobile   ● Foundation</text>
+  <text x="1156" y="303" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E6E78"><tspan fill="#34D399">●</tspan> Active Role&#160;&#160;&#160;<tspan fill="#818CF8">●</tspan> Senior Mobile&#160;&#160;&#160;<tspan fill="#38BDF8">●</tspan> Mobile&#160;&#160;&#160;<tspan fill="#71717A">●</tspan> Foundation</text>
 </svg>
