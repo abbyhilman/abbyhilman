@@ -1,127 +1,210 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 416" width="1200" height="416" role="img" aria-label="Shipped Work and Systems Matrix — 11 Projects">
+  <defs>
+    <clipPath id="headerAccentClip">
+      <rect x="44" y="49" width="1112" height="2">
+        <animate attributeName="width" from="0" to="1112" dur="1.4s" begin="0s" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <linearGradient id="headerSweep" gradientUnits="userSpaceOnUse" x1="44" y1="50" x2="1156" y2="50">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
   <!-- Canvas -->
   <rect x="0.5" y="0.5" width="1199" height="415" rx="16" fill="#161618" stroke="#2E2E36" stroke-width="1"/>
 
   <!-- Header -->
   <text x="44" y="38" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="1.6" fill="#93939B">PROJECT MATRIX · 11 SHIPPED WORKS</text>
   <text x="1156" y="38" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E6E78">MOBILE BANKING · ENTERPRISE AI · 3D WEB · CLIENT PORTALS</text>
+  <rect x="44" y="49.5" width="1112" height="1" fill="url(#headerSweep)" clip-path="url(#headerAccentClip)"/>
 
   <!-- Column Headers -->
   <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1">
-    <circle cx="50" cy="70" r="3.5" fill="#38BDF8"/>
-    <text x="61" y="74" fill="#B6B6BD">MOBILE &amp; ENTERPRISE</text>
+    <g>
+      <animate attributeName="opacity" values="0;1;1" keyTimes="0;0.14;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <circle cx="50" cy="70" r="3.5" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;0.45;1" dur="3.6s" begin="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="61" y="74" fill="#B6B6BD">MOBILE &amp; ENTERPRISE</text>
+    </g>
 
-    <circle cx="426" cy="70" r="3.5" fill="#818CF8"/>
-    <text x="437" y="74" fill="#B6B6BD">AI &amp; 3D GEOSPATIAL</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.14;0.28;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <circle cx="426" cy="70" r="3.5" fill="#818CF8">
+        <animate attributeName="opacity" values="1;0.45;1" dur="3.6s" begin="2.7s" repeatCount="indefinite"/>
+      </circle>
+      <text x="437" y="74" fill="#B6B6BD">AI &amp; 3D GEOSPATIAL</text>
+    </g>
 
-    <circle cx="802" cy="70" r="3.5" fill="#34D399"/>
-    <text x="813" y="74" fill="#B6B6BD">WEB PORTALS &amp; CMS</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.28;0.42;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <circle cx="802" cy="70" r="3.5" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.45;1" dur="3.6s" begin="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="813" y="74" fill="#B6B6BD">WEB PORTALS &amp; CMS</text>
+    </g>
   </g>
 
   <!-- Column 1: Mobile & Enterprise (4 tiles) -->
   <g transform="translate(44, 88)">
     <!-- 01 Bale Syariah -->
-    <rect x="0" y="0" width="356" height="64" rx="10" fill="#1C1C1F" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
-    <rect x="14" y="14" width="36" height="36" rx="8" fill="#162836" stroke="#38BDF8" stroke-opacity="0.45"/>
-    <text x="32" y="37" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#7DD3FC">Bl</text>
-    <text x="62" y="29" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2F2F3">Bale Syariah</text>
-    <text x="62" y="47" font-family="ui-monospace, monospace" font-size="10.5" fill="#93939B">Kotlin · Spring · Next.js · Postgres</text>
-    <text x="342" y="22" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#38BDF8">01</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.04;0.24;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.04;0.24;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="0" width="356" height="64" rx="10" fill="#1C1C1F" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.38;0.82;0.38" dur="4.2s" begin="2.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="14" y="14" width="36" height="36" rx="8" fill="#162836" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="32" y="37" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#7DD3FC">Bl</text>
+      <text x="62" y="29" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2F2F3">Bale Syariah</text>
+      <text x="62" y="47" font-family="ui-monospace, monospace" font-size="10.5" fill="#93939B">Kotlin · Spring · Next.js · Postgres</text>
+      <text x="342" y="22" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#38BDF8">01</text>
+    </g>
 
     <!-- 03 Mednefits -->
-    <rect x="0" y="74" width="356" height="64" rx="10" fill="#1C1C1F" stroke="#2E2E36" stroke-width="1"/>
-    <rect x="14" y="88" width="36" height="36" rx="8" fill="#242428" stroke="#3A3A44"/>
-    <text x="32" y="111" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#7DD3FC">Md</text>
-    <text x="62" y="103" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2F2F3">Mednefits</text>
-    <text x="62" y="121" font-family="ui-monospace, monospace" font-size="10.5" fill="#93939B">React Native · QR Pay · Maps · Redux</text>
-    <text x="342" y="96" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">03</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.10;0.30;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.10;0.30;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="74" width="356" height="64" rx="10" fill="#1C1C1F" stroke="#2E2E36" stroke-width="1"/>
+      <rect x="14" y="88" width="36" height="36" rx="8" fill="#242428" stroke="#3A3A44"/>
+      <text x="32" y="111" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#7DD3FC">Md</text>
+      <text x="62" y="103" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2F2F3">Mednefits</text>
+      <text x="62" y="121" font-family="ui-monospace, monospace" font-size="10.5" fill="#93939B">React Native · QR Pay · Maps · Redux</text>
+      <text x="342" y="96" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">03</text>
+    </g>
 
     <!-- 04 MServiceDesk -->
-    <rect x="0" y="148" width="356" height="64" rx="10" fill="#1C1C1F" stroke="#2E2E36" stroke-width="1"/>
-    <rect x="14" y="162" width="36" height="36" rx="8" fill="#242428" stroke="#3A3A44"/>
-    <text x="32" y="185" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#7DD3FC">Ms</text>
-    <text x="62" y="177" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2F2F3">MServiceDesk</text>
-    <text x="62" y="195" font-family="ui-monospace, monospace" font-size="10.5" fill="#93939B">React Native · Fastlane · Grafana</text>
-    <text x="342" y="170" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">04</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.16;0.36;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.16;0.36;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="148" width="356" height="64" rx="10" fill="#1C1C1F" stroke="#2E2E36" stroke-width="1"/>
+      <rect x="14" y="162" width="36" height="36" rx="8" fill="#242428" stroke="#3A3A44"/>
+      <text x="32" y="185" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#7DD3FC">Ms</text>
+      <text x="62" y="177" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2F2F3">MServiceDesk</text>
+      <text x="62" y="195" font-family="ui-monospace, monospace" font-size="10.5" fill="#93939B">React Native · Fastlane · Grafana</text>
+      <text x="342" y="170" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">04</text>
+    </g>
 
     <!-- 05 Orange Planner -->
-    <rect x="0" y="222" width="356" height="64" rx="10" fill="#1C1C1F" stroke="#2E2E36" stroke-width="1"/>
-    <rect x="14" y="236" width="36" height="36" rx="8" fill="#242428" stroke="#3A3A44"/>
-    <text x="32" y="259" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#7DD3FC">Op</text>
-    <text x="62" y="251" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2F2F3">Orange Planner</text>
-    <text x="62" y="269" font-family="ui-monospace, monospace" font-size="10.5" fill="#93939B">Flutter · OCR · Face ID · e-Sign</text>
-    <text x="342" y="244" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">05</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.22;0.42;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.22;0.42;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="222" width="356" height="64" rx="10" fill="#1C1C1F" stroke="#2E2E36" stroke-width="1"/>
+      <rect x="14" y="236" width="36" height="36" rx="8" fill="#242428" stroke="#3A3A44"/>
+      <text x="32" y="259" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#7DD3FC">Op</text>
+      <text x="62" y="251" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2F2F3">Orange Planner</text>
+      <text x="62" y="269" font-family="ui-monospace, monospace" font-size="10.5" fill="#93939B">Flutter · OCR · Face ID · e-Sign</text>
+      <text x="342" y="244" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">05</text>
+    </g>
   </g>
 
   <!-- Column 2: AI & 3D Geospatial (2 flagship + summary card) -->
   <g transform="translate(420, 88)">
     <!-- 02 Enterprise Smart Assistant -->
-    <rect x="0" y="0" width="356" height="101" rx="10" fill="#1E1F38" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1"/>
-    <rect x="14" y="14" width="38" height="38" rx="8" fill="#2B2E58" stroke="#818CF8" stroke-opacity="0.6"/>
-    <text x="33" y="38" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#C7D2FE">Ai</text>
-    <text x="64" y="30" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#F2F2F3">Enterprise Smart Assistant</text>
-    <text x="64" y="48" font-family="ui-monospace, monospace" font-size="10.5" fill="#A5B4FC">React · Go · Supabase pgvector · RAG</text>
-    <text x="14" y="74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#B6B6BD">Internal GenAI chat &amp; OCR knowledge CMS</text>
-    <text x="14" y="90" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#B6B6BD">with streamed grounded source citations.</text>
-    <text x="342" y="22" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#A5B4FC">02</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.18;0.40;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.18;0.40;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="0" width="356" height="101" rx="10" fill="#1E1F38" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.5;0.92;0.5" dur="4.2s" begin="2.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="14" y="14" width="38" height="38" rx="8" fill="#2B2E58" stroke="#818CF8" stroke-opacity="0.6"/>
+      <text x="33" y="38" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#C7D2FE">Ai</text>
+      <text x="64" y="30" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#F2F2F3">Enterprise Smart Assistant</text>
+      <text x="64" y="48" font-family="ui-monospace, monospace" font-size="10.5" fill="#A5B4FC">React · Go · Supabase pgvector · RAG</text>
+      <text x="14" y="74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#B6B6BD">Internal GenAI chat &amp; OCR knowledge CMS</text>
+      <text x="14" y="90" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#B6B6BD">with streamed grounded source citations.</text>
+      <text x="342" y="22" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#A5B4FC">02</text>
+    </g>
 
     <!-- 06 Tilik Nusa -->
-    <rect x="0" y="111" width="356" height="101" rx="10" fill="#1C1C1F" stroke="#818CF8" stroke-opacity="0.32" stroke-width="1"/>
-    <rect x="14" y="125" width="38" height="38" rx="8" fill="#1B2A32" stroke="#22D3EE" stroke-opacity="0.45"/>
-    <text x="33" y="149" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#67E8F9">Tn</text>
-    <text x="64" y="141" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#F2F2F3">Tilik Nusa</text>
-    <text x="64" y="159" font-family="ui-monospace, monospace" font-size="10.5" fill="#93939B">CesiumJS · TypeScript · Vite · PWA</text>
-    <text x="14" y="185" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#B6B6BD">3D Indonesia monitoring globe: BMKG,</text>
-    <text x="14" y="201" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#B6B6BD">NASA FIRMS, OpenAQ &amp; PetaBencana.</text>
-    <text x="342" y="133" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#67E8F9">06</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.28;0.50;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.28;0.50;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="111" width="356" height="101" rx="10" fill="#1C1C1F" stroke="#818CF8" stroke-opacity="0.32" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.32;0.72;0.32" dur="4.2s" begin="3.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="14" y="125" width="38" height="38" rx="8" fill="#1B2A32" stroke="#22D3EE" stroke-opacity="0.45"/>
+      <text x="33" y="149" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#67E8F9">Tn</text>
+      <text x="64" y="141" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#F2F2F3">Tilik Nusa</text>
+      <text x="64" y="159" font-family="ui-monospace, monospace" font-size="10.5" fill="#93939B">CesiumJS · TypeScript · Vite · PWA</text>
+      <text x="14" y="185" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#B6B6BD">3D Indonesia monitoring globe: BMKG,</text>
+      <text x="14" y="201" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#B6B6BD">NASA FIRMS, OpenAQ &amp; PetaBencana.</text>
+      <text x="342" y="133" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#67E8F9">06</text>
+    </g>
 
     <!-- Layer Summary Well -->
-    <rect x="0" y="222" width="356" height="64" rx="10" fill="#1A1A1E" stroke="#2E2E36" stroke-width="1"/>
-    <text x="18" y="246" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2" fill="#93939B">BREAKDOWN BY TRACK</text>
-    <g transform="translate(18, 268)" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">
-      <text x="0" y="0" fill="#7DD3FC">4</text><text x="13" y="0" font-weight="400" fill="#B6B6BD">Mobile</text>
-      <text x="86" y="0" fill="#A5B4FC">2</text><text x="99" y="0" font-weight="400" fill="#B6B6BD">AI / 3D</text>
-      <text x="180" y="0" fill="#6EE7B7">5</text><text x="193" y="0" font-weight="400" fill="#B6B6BD">Web / CMS</text>
-      <text x="292" y="0" fill="#F2F2F3">11</text><text x="311" y="0" font-weight="400" fill="#93939B">All</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.38;0.58;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.38;0.58;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="222" width="356" height="64" rx="10" fill="#1A1A1E" stroke="#2E2E36" stroke-width="1"/>
+      <text x="18" y="246" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2" fill="#93939B">BREAKDOWN BY TRACK</text>
+      <g transform="translate(18, 268)" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">
+        <text x="0" y="0" fill="#7DD3FC">4</text><text x="13" y="0" font-weight="400" fill="#B6B6BD">Mobile</text>
+        <text x="86" y="0" fill="#A5B4FC">2</text><text x="99" y="0" font-weight="400" fill="#B6B6BD">AI / 3D</text>
+        <text x="180" y="0" fill="#6EE7B7">5</text><text x="193" y="0" font-weight="400" fill="#B6B6BD">Web / CMS</text>
+        <text x="292" y="0" fill="#F2F2F3">11</text><text x="311" y="0" font-weight="400" fill="#93939B">All</text>
+      </g>
     </g>
   </g>
 
   <!-- Column 3: Web Portals & CMS (5 compact tiles) -->
   <g transform="translate(796, 88)">
-    <rect x="0" y="0" width="360" height="50" rx="9" fill="#1C1C1F" stroke="#2E2E36"/>
-    <rect x="12" y="10" width="30" height="30" rx="7" fill="#1A2E28" stroke="#34D399" stroke-opacity="0.35"/>
-    <text x="27" y="29" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6EE7B7">Th</text>
-    <text x="52" y="22" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F2F3">SDS Taman Harapan</text>
-    <text x="52" y="38" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Next.js · React · Tailwind</text>
-    <text x="346" y="29" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">07</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.32;0.52;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.32;0.52;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="0" width="360" height="50" rx="9" fill="#1C1C1F" stroke="#2E2E36"/>
+      <rect x="12" y="10" width="30" height="30" rx="7" fill="#1A2E28" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="27" y="29" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6EE7B7">Th</text>
+      <text x="52" y="22" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F2F3">SDS Taman Harapan</text>
+      <text x="52" y="38" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Next.js · React · Tailwind</text>
+      <text x="346" y="29" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">07</text>
+    </g>
 
-    <rect x="0" y="59" width="360" height="50" rx="9" fill="#1C1C1F" stroke="#2E2E36"/>
-    <rect x="12" y="69" width="30" height="30" rx="7" fill="#242428" stroke="#3A3A44"/>
-    <text x="27" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6EE7B7">Tc</text>
-    <text x="52" y="81" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F2F3">CMS Taman Harapan</text>
-    <text x="52" y="97" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Next.js · TypeScript · Admin</text>
-    <text x="346" y="88" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">08</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.39;0.59;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.39;0.59;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="59" width="360" height="50" rx="9" fill="#1C1C1F" stroke="#2E2E36"/>
+      <rect x="12" y="69" width="30" height="30" rx="7" fill="#242428" stroke="#3A3A44"/>
+      <text x="27" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6EE7B7">Tc</text>
+      <text x="52" y="81" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F2F3">CMS Taman Harapan</text>
+      <text x="52" y="97" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Next.js · TypeScript · Admin</text>
+      <text x="346" y="88" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">08</text>
+    </g>
 
-    <rect x="0" y="118" width="360" height="50" rx="9" fill="#1C1C1F" stroke="#2E2E36"/>
-    <rect x="12" y="128" width="30" height="30" rx="7" fill="#242428" stroke="#3A3A44"/>
-    <text x="27" y="147" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6EE7B7">Lj</text>
-    <text x="52" y="140" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F2F3">Lestari Jaya Tama</text>
-    <text x="52" y="156" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Next.js · GTM · Axios · SEO</text>
-    <text x="346" y="147" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">09</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.46;0.66;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.46;0.66;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="118" width="360" height="50" rx="9" fill="#1C1C1F" stroke="#2E2E36"/>
+      <rect x="12" y="128" width="30" height="30" rx="7" fill="#242428" stroke="#3A3A44"/>
+      <text x="27" y="147" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6EE7B7">Lj</text>
+      <text x="52" y="140" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F2F3">Lestari Jaya Tama</text>
+      <text x="52" y="156" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Next.js · GTM · Axios · SEO</text>
+      <text x="346" y="147" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">09</text>
+    </g>
 
-    <rect x="0" y="177" width="360" height="50" rx="9" fill="#1C1C1F" stroke="#2E2E36"/>
-    <rect x="12" y="187" width="30" height="30" rx="7" fill="#242428" stroke="#3A3A44"/>
-    <text x="27" y="206" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6EE7B7">Lc</text>
-    <text x="52" y="199" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F2F3">CMS Lestari Jaya Tama</text>
-    <text x="52" y="215" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Next.js · Leaflet · Dashboard</text>
-    <text x="346" y="206" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">10</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.53;0.73;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.53;0.73;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="177" width="360" height="50" rx="9" fill="#1C1C1F" stroke="#2E2E36"/>
+      <rect x="12" y="187" width="30" height="30" rx="7" fill="#242428" stroke="#3A3A44"/>
+      <text x="27" y="206" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6EE7B7">Lc</text>
+      <text x="52" y="199" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F2F3">CMS Lestari Jaya Tama</text>
+      <text x="52" y="215" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Next.js · Leaflet · Dashboard</text>
+      <text x="346" y="206" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">10</text>
+    </g>
 
-    <rect x="0" y="236" width="360" height="50" rx="9" fill="#1C1C1F" stroke="#2E2E36"/>
-    <rect x="12" y="246" width="30" height="30" rx="7" fill="#242428" stroke="#3A3A44"/>
-    <text x="27" y="265" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FCD34D">Dp</text>
-    <text x="52" y="258" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F2F3">Portal DPMPTSP</text>
-    <text x="52" y="274" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Vue.js · Public Licensing Portal</text>
-    <text x="346" y="265" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">11</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.60;0.82;1" dur="2.2s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0" keyTimes="0;0.60;0.82;1" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" dur="2.2s" begin="0s" fill="freeze"/>
+      <rect x="0" y="236" width="360" height="50" rx="9" fill="#1C1C1F" stroke="#2E2E36"/>
+      <rect x="12" y="246" width="30" height="30" rx="7" fill="#242428" stroke="#3A3A44"/>
+      <text x="27" y="265" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FCD34D">Dp</text>
+      <text x="52" y="258" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F2F3">Portal DPMPTSP</text>
+      <text x="52" y="274" font-family="ui-monospace, monospace" font-size="10" fill="#93939B">Vue.js · Public Licensing Portal</text>
+      <text x="346" y="265" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#6E6E78">11</text>
+    </g>
   </g>
 
   <!-- Footer -->

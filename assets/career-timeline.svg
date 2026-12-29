@@ -6,9 +6,15 @@
       <stop offset="100%" stop-color="#34D399"/>
     </linearGradient>
     <linearGradient id="curveArea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="#161618" stop-opacity="0"/>
     </linearGradient>
+    <clipPath id="areaReveal">
+      <rect x="96" y="56" width="1000" height="190">
+        <animate attributeName="width" from="0" to="1000" dur="1.9s" begin="0s" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <path id="careerCurvePath" d="M 96 228 C 200 226, 232 208, 304 202 C 378 196, 444 186, 512 172 C 584 156, 652 140, 720 128 C 792 114, 860 112, 928 96 C 992 80, 1044 74, 1096 72"/>
   </defs>
 
   <!-- Canvas -->
@@ -24,12 +30,25 @@
   <line x1="44" y1="142" x2="1156" y2="142" stroke="#24242A" stroke-width="1" stroke-dasharray="3 5"/>
   <line x1="44" y1="92" x2="1156" y2="92" stroke="#24242A" stroke-width="1" stroke-dasharray="3 5"/>
 
-  <!-- Ascending S-Curve Area + Stroke -->
-  <path d="M 96 228 C 200 226, 232 208, 304 202 C 378 196, 444 186, 512 172 C 584 156, 652 140, 720 128 C 792 114, 860 112, 928 96 C 992 80, 1044 74, 1096 72 L 1096 242 L 96 242 Z" fill="url(#curveArea)"/>
-  <path d="M 96 228 C 200 226, 232 208, 304 202 C 378 196, 444 186, 512 172 C 584 156, 652 140, 720 128 C 792 114, 860 112, 928 96 C 992 80, 1044 74, 1096 72" fill="none" stroke="url(#curveStroke)" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Ascending S-Curve Area (sweeps left-to-right on load; defaults to full width if static) -->
+  <path d="M 96 228 C 200 226, 232 208, 304 202 C 378 196, 444 186, 512 172 C 584 156, 652 140, 720 128 C 792 114, 860 112, 928 96 C 992 80, 1044 74, 1096 72 L 1096 242 L 96 242 Z" fill="url(#curveArea)" clip-path="url(#areaReveal)"/>
+
+  <!-- Ascending S-Curve Stroke (draws smoothly 2018 -> 2026 on load; defaults to full stroke if static) -->
+  <path d="M 96 228 C 200 226, 232 208, 304 202 C 378 196, 444 186, 512 172 C 584 156, 652 140, 720 128 C 792 114, 860 112, 928 96 C 992 80, 1044 74, 1096 72" fill="none" stroke="url(#curveStroke)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1040" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" from="1040" to="0" dur="1.9s" begin="0s" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" fill="freeze"/>
+  </path>
+
+  <!-- Glowing tracer dot riding along the curve during draw-in -->
+  <circle r="4.5" fill="#A5B4FC" opacity="0">
+    <animateMotion dur="1.9s" begin="0s" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" fill="freeze">
+      <mpath href="#careerCurvePath"/>
+    </animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04;0.92;1" dur="1.95s" begin="0s" fill="freeze"/>
+  </circle>
 
   <!-- Node 1: 2018 KEMKOMINFO -->
   <g>
+    <animate attributeName="opacity" values="0;1;1" keyTimes="0;0.18;1" dur="2.1s" begin="0s" fill="freeze"/>
     <line x1="96" y1="158" x2="96" y2="220" stroke="#3A3A44" stroke-width="1" stroke-dasharray="2 3"/>
     <circle cx="96" cy="228" r="6" fill="#161618" stroke="#71717A" stroke-width="2.2"/>
     <text x="96" y="128" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#93939B">2018</text>
@@ -39,6 +58,7 @@
 
   <!-- Node 2: 2019-2020 GenIO -->
   <g>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.14;0.34;1" dur="2.1s" begin="0s" fill="freeze"/>
     <line x1="304" y1="130" x2="304" y2="194" stroke="#3A3A44" stroke-width="1" stroke-dasharray="2 3"/>
     <circle cx="304" cy="202" r="6" fill="#161618" stroke="#818CF8" stroke-width="2.2"/>
     <text x="304" y="100" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#93939B">2019–2020</text>
@@ -48,6 +68,7 @@
 
   <!-- Node 3: 2020 Mednefits -->
   <g>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.28;0.48;1" dur="2.1s" begin="0s" fill="freeze"/>
     <line x1="512" y1="180" x2="512" y2="210" stroke="#3A3A44" stroke-width="1" stroke-dasharray="2 3"/>
     <circle cx="512" cy="172" r="6" fill="#161618" stroke="#38BDF8" stroke-width="2.2"/>
     <text x="512" y="142" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#93939B">2020</text>
@@ -58,6 +79,7 @@
 
   <!-- Node 4: 2021-2022 AGIT -->
   <g>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.44;0.64;1" dur="2.1s" begin="0s" fill="freeze"/>
     <line x1="720" y1="136" x2="720" y2="174" stroke="#3A3A44" stroke-width="1" stroke-dasharray="2 3"/>
     <circle cx="720" cy="128" r="6" fill="#161618" stroke="#38BDF8" stroke-width="2.2"/>
     <text x="720" y="96" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#93939B">2021–2022</text>
@@ -68,6 +90,7 @@
 
   <!-- Node 5: 2022-2026 Hanwha Life -->
   <g>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.60;0.80;1" dur="2.1s" begin="0s" fill="freeze"/>
     <line x1="928" y1="104" x2="928" y2="150" stroke="#3A3A44" stroke-width="1" stroke-dasharray="2 3"/>
     <circle cx="928" cy="96" r="6.5" fill="#161618" stroke="#818CF8" stroke-width="2.5"/>
     <text x="928" y="64" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#A5B4FC">2022–2026</text>
@@ -76,8 +99,13 @@
     <text x="928" y="264" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#93939B">Flutter · OCR · Face ID</text>
   </g>
 
-  <!-- Node 6: 2026-Present BSN -->
+  <!-- Node 6: 2026-Present BSN (with gentle pulsing halo after arrival) -->
   <g>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.78;1" dur="2.1s" begin="0s" fill="freeze"/>
+    <circle cx="1096" cy="72" r="6.5" fill="none" stroke="#34D399" stroke-width="1.8" opacity="0">
+      <animate attributeName="r" values="6.5;18" dur="2.2s" begin="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0" dur="2.2s" begin="2.1s" repeatCount="indefinite"/>
+    </circle>
     <circle cx="1096" cy="72" r="12" fill="#34D399" fill-opacity="0.16"/>
     <circle cx="1096" cy="72" r="6.5" fill="#34D399" stroke="#161618" stroke-width="2"/>
     <rect x="1014" y="96" width="164" height="58" rx="8" fill="#1C1C1F" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>

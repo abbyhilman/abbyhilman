@@ -17,7 +17,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://abby-hilman.netlify.app"><img src="./assets/career-timeline.svg" alt="Career Chronicle 2018–2026" width="100%" /></a>
+  <a href="https://abby-hilman.netlify.app"><img src="./assets/career-timeline.svg?v=2" alt="Career Chronicle 2018–2026" width="100%" /></a>
 </div>
 
 <div align="center">
@@ -37,13 +37,13 @@
 <br/>
 
 <div align="center">
-  <a href="https://abby-hilman.netlify.app"><img src="./assets/project-map.svg" alt="Project Matrix — 11 Shipped Works" width="100%" /></a>
+  <a href="https://abby-hilman.netlify.app"><img src="./assets/project-map.svg?v=2" alt="Project Matrix — 11 Shipped Works" width="100%" /></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/delivery-pipeline.svg" alt="Engineering Pipeline — End-to-End Delivery" width="100%" />
+  <img src="./assets/delivery-pipeline.svg?v=2" alt="Engineering Pipeline — End-to-End Delivery" width="100%" />
 </div>
 
 ---
