@@ -10,6 +10,24 @@
       <stop offset="60%" stop-color="#4F46E5"/>
       <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
     </linearGradient>
+    <radialGradient id="ahBg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#21143a"/>
+      <stop offset="52%" stop-color="#08070d"/>
+      <stop offset="100%" stop-color="#010102"/>
+    </radialGradient>
+    <linearGradient id="ahMark" x1="18%" y1="12%" x2="84%" y2="88%">
+      <stop offset="0%" stop-color="#f4f1ff"/>
+      <stop offset="48%" stop-color="#b9a7ff"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="ahGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0.45 0 0 0 0.36 0 0.18 0 0 0.05 0 0 0.8 0 1 0 0 0 0.75 0" result="purple"/>
+      <feMerge>
+        <feMergeNode in="purple"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
     <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.045"/>
     </pattern>
@@ -22,13 +40,22 @@
   <rect x="44" y="0.5" width="320" height="2" rx="1" fill="url(#accentBar)"/>
 
   <!-- Eyebrow -->
-  <g transform="translate(56, 54)">
+  <g transform="translate(56, 46)">
     <circle cx="5" cy="-4" r="4" fill="#34D399"/>
     <text x="18" y="0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="1.6" fill="#93939B">@ABBYHILMAN · JAKARTA, INDONESIA</text>
   </g>
 
+  <!-- AH Monogram Vector Logo (from abby-hilman-portofolio/src/public/images/abby_logo.svg) -->
+  <g transform="translate(56, 68) scale(0.05859375)">
+    <rect width="1024" height="1024" rx="220" fill="url(#ahBg)"/>
+    <path d="M184 736 388 256h114l204 480H574l-34-92H348l-34 92H184Zm202-196h116l-58-160-58 160Z" fill="url(#ahMark)" filter="url(#ahGlow)"/>
+    <path d="M642 256h126v172h92V256h126v480H860V548h-92v188H642V256Z" fill="url(#ahMark)" filter="url(#ahGlow)" opacity=".92"/>
+    <path d="M148 802h728" stroke="#a855f7" stroke-width="20" stroke-linecap="round" opacity=".38"/>
+  </g>
+  <rect x="56" y="68" width="60" height="60" rx="13" fill="none" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1.2"/>
+
   <!-- Main Heading -->
-  <text x="56" y="122" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.6" fill="#F2F2F3">Abby Hilman</text>
+  <text x="132" y="117" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.6" fill="#F2F2F3">Abby Hilman</text>
 
   <!-- Subtitle -->
   <text x="56" y="160" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="500" letter-spacing="-0.3" fill="#B6B6BD">Full-stack developer with a <tspan fill="#A5B4FC">mobile background</tspan>.</text>
